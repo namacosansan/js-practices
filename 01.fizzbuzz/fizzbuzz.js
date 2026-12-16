@@ -1,4 +1,4 @@
-for (let x = 1; x <= 100; x++) {
+for (let x = 1; x <= 20; x++) {
   if (x % 15 === 0) {
     console.log("FizzBuzz");
   } else if (x % 5 === 0) {
@@ -6,6 +6,6 @@ for (let x = 1; x <= 100; x++) {
   } else if (x % 3 === 0) {
     console.log("Fizz");
   } else {
-    console.log(x);
+    console.log(String(x));
   }
 }
