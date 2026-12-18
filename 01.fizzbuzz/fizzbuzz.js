@@ -1,11 +1,13 @@
-for (let x = 1; x <= 20; x++) {
-  if (x % 15 === 0) {
+#!/usr/bin/env node
+
+for (let i = 1; i <= 20; i++) {
+  if (i % 5 === 0 && i % 3 === 0) {
     console.log("FizzBuzz");
-  } else if (x % 5 === 0) {
-    console.log("Buzz");
-  } else if (x % 3 === 0) {
+  } else if (i % 3 === 0) {
     console.log("Fizz");
+  } else if (i % 5 === 0) {
+    console.log("Buzz");
   } else {
-    console.log(String(x));
+    console.log(String(i));
   }
 }
